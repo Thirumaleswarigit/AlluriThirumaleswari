@@ -1,0 +1,20 @@
+class OddSeries:
+    def __init__(self, a):
+        self.a = a
+    def generate_series(self):
+        if self.a % 2 == 0:
+            n = self.a - 1
+        else:
+            n = self.a
+
+        series = []
+        num = 1
+        count = 0
+        while count < n:
+            series.append(str(num)) 
+            num += 2
+            count += 1
+        return ", ".join(series)
+a = int(input("Enter a number: "))
+series_obj = OddSeries(a)
+print(series_obj.generate_series())
